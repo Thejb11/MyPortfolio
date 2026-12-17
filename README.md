@@ -56,3 +56,4 @@ Then open `index.html` in your browser.
 
 - **LinkedIn:** [albatool-alahmari](https://www.linkedin.com/in/albatool-alahmari)
 - **GitHub:** [@Thejb11](https://github.com/Thejb11)
+- **Email:** [batool.alahmari@hotmail.com](mailto:batool.alahmari@hotmail.com)
